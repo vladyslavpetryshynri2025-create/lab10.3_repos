@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\epicp\\source\\repos\\pr10.3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3E07CD75-64CA-4DE7-B769-A1432AFA4A2E}|pr10.3\\pr10.3.vcxproj|C:\\Users\\epicp\\source\\repos\\pr10.3\\pr10.3\\pr10.3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3E07CD75-64CA-4DE7-B769-A1432AFA4A2E}|pr10.3\\pr10.3.vcxproj|solutionrelative:pr10.3\\pr10.3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|C:\\Users\\epicp\\source\\repos\\pr10.3\\UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5768658D-5753-57BE-9F55-89088097DC31}|UnitTest1\\UnitTest1.vcxproj|solutionrelative:UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest1.cpp",
+              "DocumentMoniker": "C:\\Users\\epicp\\source\\repos\\pr10.3\\UnitTest1\\UnitTest1.cpp",
+              "RelativeDocumentMoniker": "UnitTest1\\UnitTest1.cpp",
+              "ToolTip": "C:\\Users\\epicp\\source\\repos\\pr10.3\\UnitTest1\\UnitTest1.cpp",
+              "RelativeToolTip": "UnitTest1\\UnitTest1.cpp",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAqwAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-03T19:37:05.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "pr10.3.cpp",
+              "DocumentMoniker": "C:\\Users\\epicp\\source\\repos\\pr10.3\\pr10.3\\pr10.3.cpp",
+              "RelativeDocumentMoniker": "pr10.3\\pr10.3.cpp",
+              "ToolTip": "C:\\Users\\epicp\\source\\repos\\pr10.3\\pr10.3\\pr10.3.cpp",
+              "RelativeToolTip": "pr10.3\\pr10.3.cpp",
+              "ViewState": "AgIAAL8AAAAAAAAAAAAAAMQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-03T19:30:40.357Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
